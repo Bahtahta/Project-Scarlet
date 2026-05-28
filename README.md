@@ -4,6 +4,8 @@ Project-Scarlet is a fast, efficient smart recording application designed for Wi
 
 It is built for recording personal meetings, gameplay, and other user-created content with minimal impact on performance and recording quality.
 
+Project-Scarlet is and will always be a free to use program under my sted. This applies to the repository and releases. This is a promise!
+
 ## Features
 - Full recording software with a graphical user interface
 - Support for video format conversion
@@ -14,9 +16,9 @@ It is built for recording personal meetings, gameplay, and other user-created co
 - Free to use
 
 ## Planned Platform Support
-Windows
-Linux
-Android support planned
+- Windows
+- Linux
+- Android support planned
 
 ## Intended Use
 
