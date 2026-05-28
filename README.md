@@ -4,7 +4,11 @@ Project-Scarlet is a fast, efficient smart recording application designed for Wi
 
 It is built for recording personal meetings, gameplay, and other user-created content with minimal impact on performance and recording quality.
 
-Project-Scarlet is and will always be a free to use program under my sted. This applies to the repository and releases. This is a promise!
+Official Project-Scarlet releases from Bahtahta (BRM) will remain free to use.
+
+Project-Scarlet is released under the MIT License.
+
+Third-party forks, modified versions, or redistributed builds are not official Project-Scarlet releases unless clearly approved by Bahtahta (BRM).
 
 ## Features
 - Full recording software with a graphical user interface
@@ -13,7 +17,6 @@ Project-Scarlet is and will always be a free to use program under my sted. This 
 - Automatic resume when activity continues
 - Built-in DVD burning tools
 - Built-in DVD menu creator
-- Free to use
 
 ## Planned Platform Support
 - Windows
@@ -44,6 +47,12 @@ Project-Scarlet is provided as-is, without warranty of any kind. The developer i
 
 Project-Scarlet is currently in development. Features, platform support, and performance may change over time.
 
+## Official Releases
+
+Only releases published by Bahtahta (BRM) through the official Project-Scarlet repository or approved distribution channels should be considered official Project-Scarlet builds.
+
+Third-party forks, modified builds, or redistributed versions may behave differently and are not endorsed unless clearly approved by Bahtahta (BRM).
+
 ## Credits
 
 Created by Bahtahta (BRM)
@@ -51,3 +60,11 @@ Created by Bahtahta (BRM)
 ## Special Thanks
 
 To everyone who believed in me.
+
+## Terms Acceptance
+
+Future official releases of Project-Scarlet may require users to review and accept the Terms of Use, Privacy Notice, and associated licenses before using the application.
+
+If a user does not agree to these terms, the application may close and prevent further use of the official build.
+
+These terms are intended to encourage lawful, responsible, and transparent use of Project-Scarlet. They do not change the rights granted by the MIT License for the Project-Scarlet source code.
